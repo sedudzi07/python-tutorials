@@ -1,10 +1,7 @@
-def greet_user(name):
-   
 
-    print(f"hi {name}")
-    print("welcome on board")
+num1 = int(input("enter your first number: "))
+num2  = int(input("enter your second number: "))
 
+product  = int(num1 * num2)
 
-print("start")
-greet_user("Tony")
-print("finished")
+print(f"the product of the two numbers is {product}")
